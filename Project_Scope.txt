@@ -1,0 +1,8 @@
+DEMOBANK – PROJECT SCOPE
+
+Project type: Independent QA portfolio practice using a fictional banking application.
+Objective: Demonstrate practical manual QA skills through test planning, test case design, execution, defect reporting, basic SQL and introductory API checks.
+In scope: Login, OTP, dashboard, fund transfer, insufficient balance, transaction history, duplicate transfer prevention, logout/session handling.
+Out of scope for the first version: Real banking integration, real customer data, production payment processing, automation framework development.
+Testing approach: Define scenarios, write test cases, execute them against a demo environment, record actual results, report reproducible defects and retain evidence.
+Data: Fictional test data only.
